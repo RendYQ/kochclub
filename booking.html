@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бронирование - KochClub</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header>
+        <div class="container header__container"> 
+            <div class="header__image">
+                <img src="img/KochClub.png" alt="KochClub">
+            </div>
+            <button class="burger" aria-label="Открыть меню">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="menu">
+                <a href="index.html" class="button">Новости</a>
+                <a href="index.html" class="button">О нас</a>
+                <a href="index.html" class="button">Частые вопросы</a>
+                <a href="index.html" class="button">Тарифы</a>
+            </nav>
+        </div>
+    </header>
+    
+    <main>
+        <section class="booking-section container">
+            <div class="booking-form__wrapper">
+                <h2 class="booking-form__title">Форма бронирования</h2>
+                <form class="booking-form form" action="#" id="bookingForm" novalidate>
+                    
+                    <div class="form__field">
+                        <input type="text" name="name" placeholder="ФИО" class="booking-form__input">
+                        <div class="form__error"></div>
+                    </div>
+
+                    <div class="form__field">
+                        <input type="tel" name="phone" placeholder="Номер телефона" class="booking-form__input">
+                        <div class="form__error"></div>
+                    </div>
+
+                    <div class="form__field">
+                        <input type="email" name="email" placeholder="Почта" class="booking-form__input">
+                        <div class="form__error"></div>
+                    </div>
+
+                    <div class="form__field">
+                        <select name="tariff" class="booking-form__input booking-form__select">
+                            <option value="" disabled selected>Выберите тариф</option>
+                            <option value="basic">Basic (69 руб/час)</option>
+                            <option value="vip">VIP (150 руб/час)</option>
+                            <option value="premium">Premium (399 руб/час)</option>
+                        </select>
+                        <div class="form__error"></div>
+                    </div>
+
+                    <button type="submit" class="booking-form__submit button" id="submitBtn" disabled>Отправить</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="map-section container">
+            <div class="map-wrapper">
+                <img src="img/map.png" alt="Карта проезда" class="map-image">
+            </div>
+        </section>
+
+        <section class="contacts-section container">
+            <h3 class="contacts__phone">Номер телефона администрации для связи - <span>+7 (952) 812-52-67</span></h3>
+            <a href="index.html" class="button contacts__home-btn">На главную</a>
+        </section>
+    </main>
+    
+    <footer class="container">
+        <p class="footer_text">© 2002–2026. Koch Club Co. Ltd. Все права защищены.</p>
+    </footer>
+
+    <div class="modal" id="successModal">
+        <div class="modal__content">
+            <h2 class="modal__title">Спасибо за вашу заявку!<br>Бронирование прошло успешно</h2>
+            <a href="index.html" class="button modal__btn">На главную</a>
+        </div>
+    </div>
+
+    <script src="js/script.js" defer></script>
+</body>
+</html>

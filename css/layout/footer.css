@@ -1,0 +1,8 @@
+footer {
+    display: flex;
+    justify-content: center;
+}
+
+.footer_text {
+    color: var(--color-text-dark);
+}
