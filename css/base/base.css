@@ -96,6 +96,11 @@ button {
     margin-bottom: 15px;
 }
 
+.description__about {
+    margin-bottom: 45px;
+    margin-top: 45px;
+}
+
 .description {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -111,8 +116,8 @@ button {
 .bootcamp_desc { grid-area: 3 / 2 / 4 / 3; } 
 
 .rate__list {
-    margin-bottom: 90px;
-    margin-top: 90px;
+    margin-bottom: 45px;
+    margin-top: 45px;
 }
 
 .rate_text {
@@ -195,6 +200,11 @@ button {
     border-radius: 50px;
 }
 
+.news__title {
+    margin-bottom: 45px;
+    margin-top: 45px;
+}
+
 .news__last {
     padding-top: 15px;
 }
@@ -212,6 +222,11 @@ button {
     padding-left: 15px;
     padding-right: 15px;
     margin: 10px;
+}
+
+.questions__title {
+    margin-bottom: 45px;
+    margin-top: 45px;
 }
 
 .questions {
@@ -382,4 +397,8 @@ button {
   
   .accordion__item_open .accordion__content {
     grid-template-rows: 1fr;
+  }
+
+  .accordion__text {
+    color: #FD388A;
   }
